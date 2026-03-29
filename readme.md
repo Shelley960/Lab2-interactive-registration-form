@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Github URL: (https://github.com/Shelley960/Lab1-dynamic-shopping-cart)
+- Github URL: (https://github.com/Shelley960/Lab2-interactive-registration-form)
 
 ## My process
 
@@ -38,37 +38,34 @@ Users should be able to:
 
 - Semantic HTML5 markup
 - CSS custom properties
-- Flexbox
 - javascript
 
 
 ### What I learned
 
-Understand more how to use DOM with HTML, css, and javascript.  
+Understand how to use DOM manipulation, event handling, HTML5 and JavaScript form validation, and localStorage.  
 
 
 ### Continued development
 
-I need to practice more so I can finish faster.
+It is not 100% perfect.
 
 
 ### Useful resources
 
-- [Per Scholas](https://ps-lms.vercel.app/curriculum/se/412) - This helped me understand how to use DOM.  It is simplify for me to understand.  
+- [Per Scholas](https://ps-lms.vercel.app/curriculum/se/412) - This helped me understand how to use DOM manipulation, event handling, HTML5 and JavaScript form validation, and localStorage.  It is simplify for me to understand.  
 - [w3schools](https://www.ew3schools.com) - This is another good site that help me understand how to use DOM, HTML, javascript, and css.
 
 
 ### Reflection Questions:
 
-1. How did you dynamically create and append new elements to the DOM?
-    1. User will input the value.  
-    2. I will use getElementById to assign to a value. 
-    3. Check did user put in the correct value.
-    4. Put in the array
-    5. Display the array 
-2. What steps did you take to ensure accurate updates to the total price?
-    At nedd to mulitple the price and quantity to get the total amount for just that item.  I need to use console.log to make sure the amount is accurate.  Then we call the updateTotalPrice function to calculate all item total amount.  
-3. How did you handle invalid input for product name or price?
-    I need to think up the logic first before google search how to do it.  At first I try to use Number.isInteger() for the Quantity but I can't make it work so I think to check is there decimal in there.  Then, I need to know how to use Regex to check is the input price is whole number and/or two decimal number.   
-4. What challenges did you face when implementing the remove functionality?
-    I need to understand what is the remove fucntion doing first.  Then, I need to figure out how to call this function to remove the item in the list.  
+1. How did event.preventDefault() help in handling form submission?
+    It stops the default from submission.
+2. What is the difference between using HTML5 validation attributes and JavaScript-based validation? Why might you use both?
+    HTML5 validation is convenient.  That allow you perform basic form valiation without writing any JavaScript.  JavaScript-based validation has more control and flexibility for complex validation scenarios and custom user feedback.  
+3. Explain how you used localStorage to persist and retrieve the username. What are the limitations of localStorage for storing sensitive data?
+    I used setItem() to store the username in localStorage.  Wheneven I refresh the page, it will put the username in the textbox.  The limitations of localStorage is lack of security and hacker can get the data like username and password.  
+4. Describe a challenge you faced in implementing the real-time validation and how you solved it.
+    I need to think how to check is that an email formate and meet the password requirement.  It took awhile for me to come up to check is there @ and .  Then, I need to think how to check number and uppercase and lowercase letter.  
+5. How did you ensure that custom error messages were user-friendly and displayed at the appropriate times?
+    Every single if statement, I need to test is the logic working or not.  I need to print out the console log to let me know first.  Then, I will go to the next one.  
